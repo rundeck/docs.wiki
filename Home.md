@@ -48,8 +48,8 @@ Release:
 # Progress
 
 - [x] new repo created
-- [ ] existing docs imported
+- [x] existing docs imported
 - [ ] new process added to publish docs from new repo
-- [ ] old docs removed from rundeck/rundeck
-- [ ] old release process changed to not update rundeck/rundeck/docs 
+- [x] old docs removed from rundeck/rundeck
+- [x] old release process changed to not update rundeck/rundeck/docs 
 - [ ] ..?
