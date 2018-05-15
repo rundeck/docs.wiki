@@ -24,10 +24,10 @@ Note: previous (<5/2018) Rundeck Docs info: https://github.com/rundeck/rundeck/w
 Development:
 
 * Rundeck OSS/Pro releases are 1:1 synched: OSS version vX.Y.Z tracks PRO version vQ.R.S
-* rundeck/docs repo has separate branch for each minor OSS release vX.Y
-* documentation for release vX.Y.Z OSS is added to branch vX.Y
-* documentation for PRO vQ.R.S is also added to branch vX.Y
-* release of OSS vX.Y.Z will tag branch vX.Y with tag "vX.Y.Z"
+* rundeck/docs repo has separate branch for each minor OSS release #.#.x
+* documentation for release vX.Y.Z OSS is added to branch X.Y.x
+* documentation for PRO vQ.R.S is also added to branch X.Y.x
+* release of OSS vX.Y.Z will tag branch X.Y.x with tag "vX.Y.Z"
 
 Build:
 
@@ -36,7 +36,7 @@ Build:
 Release:
 
 * Rundeck OSS vX.Y.Z or PRO vQ.R.S is released and tagged
-* documentation branch vX.Y is tagged with "vX.Y.Z"
+* documentation branch X.Y.x is tagged with "vX.Y.Z"
 * tagged branch is used to generate HTML documentation
 * generated docs repo [rundeck/rundeck-docs](https://github.com/rundeck/rundeck-docs) cloned, and new branch "docsX.Y.Z" created, HTML content committed and pushed
 * rundeck-org site repo [rundeck/rundeck-org-site](https://github.com/rundeck/rundeck-org-site) cloned
