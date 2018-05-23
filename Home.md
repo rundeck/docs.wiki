@@ -49,7 +49,7 @@ Release:
 
 - [x] new repo created
 - [x] existing docs imported
-- [ ] new process added to publish docs from new repo
+- [x] new process added to publish docs from new repo
 - [x] old docs removed from rundeck/rundeck
 - [x] old release process changed to not update rundeck/rundeck/docs 
 - [ ] ..?
