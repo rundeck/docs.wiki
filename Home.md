@@ -26,14 +26,16 @@ Development:
 * Rundeck OSS/Pro releases are 1:1 synched: OSS version vX.Y.Z tracks PRO version vQ.R.S
 * rundeck/docs repo has separate branch for each minor OSS release #.#.x
 * documentation for release vX.Y.Z OSS is added to branch X.Y.x
-* documentation for PRO vQ.R.S is also added to branch X.Y.x
 * release of OSS vX.Y.Z will tag branch X.Y.x with tag "vX.Y.Z"
+* additional Branch information: [Branches](https://github.com/rundeck/docs/wiki/Branches)
 
 Build:
 
 * using existing build mechanism from OSS (makefile/pandoc/edam.groovy)
 
 Release:
+
+(implemented in ci-deploy.sh script)
 
 * Rundeck OSS vX.Y.Z or PRO vQ.R.S is released and tagged
 * documentation branch X.Y.x is tagged with "vX.Y.Z"
@@ -52,4 +54,4 @@ Release:
 - [x] new process added to publish docs from new repo
 - [x] old docs removed from rundeck/rundeck
 - [x] old release process changed to not update rundeck/rundeck/docs 
-- [ ] ..?
+- [ ] streamline maintenance of docs, see [Branches](https://github.com/rundeck/docs/wiki/Branches)
