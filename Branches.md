@@ -1,6 +1,6 @@
 # Information about git branches in the docs repo
 
-* [3.0.x][] - 3.0 line of docs, published automatically to <http://rundeck.org/3.0.x-SNAPSHOT/>
+* [3.0.x][] - 3.0 line of docs, published automatically to <http://rundeck.org/3.0.x/>
 * [3.0.0-maint][] - 3.0.0 published docs, published only when tagged to <http://rundeck.org/3.0.0>
 
 # tagging
