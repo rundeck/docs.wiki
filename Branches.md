@@ -1,11 +1,12 @@
 # Information about git branches and tags in the docs repo
 
-Pushing to 3.0.x branch, or pushing a version Tag, will cause docs to deploy, via the ci-deploy.sh script
+Pushing to 3.0.x branch, or pushing a version Tag, will cause docs to deploy, via the ci-deploy.sh script.
+
 
 ## Branches
 
 * [3.0.x][] - 3.0 line of docs, published automatically to <http://rundeck.org/3.0.x/>
-* [3.0.0-maint][] - 3.0.0 published docs, published only when tagged to <http://rundeck.org/3.0.0>
+* [3.0.0-maint][] - 3.0.0 published docs, published automatically to <http://rundeck.org/3.0.0>
 
 # Tags
 
