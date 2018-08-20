@@ -15,9 +15,6 @@ Note: previous (<5/2018) Rundeck Docs info: https://github.com/rundeck/rundeck/w
 * include Rundeck PRO documentation within the source base
 * track Rundeck OSS/PRO release identification along with documentation
 
-# Side effects
-
-* rundeck OSS release process inclusion of changelog in generated documentation will be removed
 
 # Workflow
 
@@ -37,15 +34,15 @@ Release:
 
 (implemented in ci-deploy.sh script)
 
-* Rundeck OSS vX.Y.Z or PRO vQ.R.S is released and tagged
+* Rundeck version vX.Y.Z is released and tagged
 * documentation branch X.Y.x is tagged with "vX.Y.Z"
 * tagged branch is used to generate HTML documentation
 * generated docs repo [rundeck/rundeck-docs](https://github.com/rundeck/rundeck-docs) cloned, and new branch "docsX.Y.Z" created, HTML content committed and pushed
 * rundeck-org site repo [rundeck/rundeck-org-site](https://github.com/rundeck/rundeck-org-site) cloned
     * new git submodule "X.Y.Z" created pointing at `rundeck/rundeck-docs@docsX.Y.Z`
-    * new git submodule "proQ.R.S" created pointing at same location
 * IF this release is not a maintenance release
     * git submodule "docs" is updated to point to same location
+    * See [[Branches]] page for more info on auto-deploy for branch/tags.
 
 # Progress
 
